@@ -4,7 +4,7 @@
     "name": "@robpike.io",
     "user": "robpike"
   },
-  "last_success": "2026-12-02",
+  "last_success": "2026-12-03",
   "posts": {
     "cosocial.ca/117260147453883348": {
       "host": "cosocial.ca",
@@ -431,7 +431,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -440,7 +440,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -448,7 +448,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -528,7 +528,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -537,7 +537,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -545,7 +545,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -625,7 +625,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -634,7 +634,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -642,7 +642,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -690,7 +690,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235356,
+              "followers_count": 235425,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -699,13 +699,13 @@
               "hide_collections": false,
               "id": "110272491897322318",
               "indexable": false,
-              "last_status_at": "2026-12-01",
+              "last_status_at": "2026-12-03",
               "locked": false,
               "note": "<p>Original news, reviews, analysis of tech trends, and expert advice on the most fundamental aspects of tech.</p><p>Official Ars Technica account. 🟠</p>",
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13758,
+              "statuses_count": 13769,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -828,7 +828,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -837,7 +837,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -845,7 +845,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -925,7 +925,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -934,7 +934,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -942,7 +942,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -997,15 +997,15 @@
                 {
                   "name": "Website",
                   "value": "<a href=\"https://filippo.io\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">filippo.io</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-01T17:55:01.850+00:00"
+                  "verified_at": "2026-12-02T20:36:45.324+00:00"
                 },
                 {
                   "name": "GitHub",
                   "value": "<a href=\"https://github.com/FiloSottile\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/FiloSottile</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-01T17:55:02.379+00:00"
+                  "verified_at": "2026-12-02T20:36:45.881+00:00"
                 }
               ],
-              "followers_count": 14051,
+              "followers_count": 14058,
               "following_count": 36,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/076/404/565/444/923/original/69d26800c3bc0476.jpg",
@@ -1014,13 +1014,13 @@
               "hide_collections": false,
               "id": "110076404565444923",
               "indexable": true,
-              "last_status_at": "2026-12-01",
+              "last_status_at": "2026-12-03",
               "locked": false,
               "note": "<p>RC F'13, F2'17<br>Cryptogopher / Go cryptography maintainer<br>Geomys founder (<a href=\"https://geomys.org\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">geomys.org</span><span class=\"invisible\"></span></a>)</p><p><a href=\"https://mkcert.dev\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">mkcert.dev</span><span class=\"invisible\"></span></a> / <a href=\"https://age-encryption.org\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">age-encryption.org</span><span class=\"invisible\"></span></a> / <a href=\"https://sunlight.dev\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">sunlight.dev</span><span class=\"invisible\"></span></a></p><p>🕳️ “Gaze not into the abyss, lest you become recognized as an abyss domain expert, and they expect you keep gazing into the damn thing.” —<span class=\"h-card\" translate=\"no\"><a href=\"https://abyssdomain.expert/@nickm\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nickm</span></a></span></p><p><a href=\"https://filippo.io/newsletter\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">filippo.io/newsletter</span><span class=\"invisible\"></span></a></p>",
               "show_featured": false,
               "show_media": false,
               "show_media_replies": true,
-              "statuses_count": 1141,
+              "statuses_count": 1142,
               "uri": "https://abyssdomain.expert/users/filippo",
               "url": "https://abyssdomain.expert/@filippo",
               "username": "filippo"
@@ -1136,7 +1136,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1145,7 +1145,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1153,7 +1153,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1233,7 +1233,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1242,7 +1242,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1250,7 +1250,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1330,7 +1330,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1339,7 +1339,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1347,7 +1347,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1427,7 +1427,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1436,7 +1436,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1444,7 +1444,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1550,7 +1550,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1559,7 +1559,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1567,7 +1567,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1673,7 +1673,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1682,7 +1682,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1690,7 +1690,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1770,7 +1770,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1779,7 +1779,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1787,7 +1787,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1893,7 +1893,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1902,7 +1902,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -1910,7 +1910,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1990,7 +1990,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1999,7 +1999,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2007,7 +2007,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2039,7 +2039,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 63,
+        "reblogs_count": 59,
         "replies_count": 3,
         "sensitive": false,
         "spoiler_text": "",
@@ -2087,7 +2087,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2096,7 +2096,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2104,7 +2104,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2184,7 +2184,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2193,7 +2193,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2201,7 +2201,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2300,7 +2300,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2309,7 +2309,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2317,7 +2317,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2365,7 +2365,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235356,
+              "followers_count": 235425,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -2374,13 +2374,13 @@
               "hide_collections": false,
               "id": "110272491897322318",
               "indexable": false,
-              "last_status_at": "2026-12-01",
+              "last_status_at": "2026-12-03",
               "locked": false,
               "note": "<p>Original news, reviews, analysis of tech trends, and expert advice on the most fundamental aspects of tech.</p><p>Official Ars Technica account. 🟠</p>",
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13758,
+              "statuses_count": 13769,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -2503,7 +2503,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2512,7 +2512,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2520,7 +2520,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2587,13 +2587,13 @@
               "hide_collections": false,
               "id": "110165433338725364",
               "indexable": false,
-              "last_status_at": "2026-12-01",
+              "last_status_at": "2026-12-02",
               "locked": false,
               "note": "<p><a href=\"https://infosec.exchange/tags/appsec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>appsec</span></a> <a href=\"https://infosec.exchange/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> nerd, CPO/CTO @ NINJIO, photographer, author, she/her</p><p>I work on the part of security that has feelings. Helping people stay safe as AI changes how we build software, and when we can’t tell what’s real any more. Writing Security with feelings: laurabellmain.com</p>",
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 142,
+              "statuses_count": 144,
               "uri": "https://infosec.exchange/users/ladynerd",
               "url": "https://infosec.exchange/@ladynerd",
               "username": "ladynerd"
@@ -2725,7 +2725,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2734,7 +2734,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2742,7 +2742,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2766,7 +2766,7 @@
           "embed_url": "",
           "height": 200,
           "html": "<iframe width=\"113\" height=\"200\" src=\"https://www.youtube.com/embed/ZhydooN9BMg?feature=oembed\" frameborder=\"0\" allowfullscreen=\"\" sandbox=\"allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms\"></iframe>",
-          "image": "https://m.f-h.co/cosocial-ca/cache/preview_cards/images/015/563/595/original/e4d6ff92144ff4f2.jpg",
+          "image": "https://m.f-h.co/cosocial-ca/cache/preview_cards/images/015/563/595/original/935bb721dc325b9d.jpg",
           "image_description": "",
           "language": null,
           "provider_name": "YouTube",
@@ -2847,7 +2847,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15153,
+          "followers_count": 15154,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2856,7 +2856,7 @@
           "hide_collections": null,
           "id": "116797067566758377",
           "indexable": true,
-          "last_status_at": "2026-12-01",
+          "last_status_at": "2026-12-03",
           "locked": false,
           "noindex": false,
           "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
@@ -2864,7 +2864,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 272,
+          "statuses_count": 273,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
