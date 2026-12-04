@@ -1,5 +1,509 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>daniel:// stenberg:// · Mastodon readable feed</title><link>https://jeangnc.github.io/mastodon-reader-feeds/</link><description>Readable public posts by bagder@mastodon.social</description><item><title>Welcome Ilia Alshanetsky as #curl commit author 1608:</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117717039766917587.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117717039766917587</guid><pubDate>Wed, 02 Dec 2026 13:51:18 +0000</pubDate><description>&lt;p&gt;Welcome Ilia Alshanetsky as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1608: &lt;a href="https://github.com/curl/curl/issues/24220" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;220&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel><title>daniel:// stenberg:// · Mastodon readable feed</title><link>https://jeangnc.github.io/mastodon-reader-feeds/</link><description>Readable public posts by bagder@mastodon.social</description><item><title>Welcome lingyicute as #curl commit author 1611:</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117724549028335518.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117724549028335518</guid><pubDate>Thu, 03 Dec 2026 21:41:01 +0000</pubDate><description>&lt;p&gt;Welcome lingyicute as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1611: &lt;a href="https://github.com/curl/curl/issues/24230" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;230&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24230"&gt;tool_getparam: let --tls-max default work with a minimum TLS version by lingyicute · Pull Request #24230 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117724549028335518"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;Welcome lingyicute as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1611: &lt;a href="https://github.com/curl/curl/issues/24230" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;230&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24230"&gt;tool_getparam: let --tls-max default work with a minimum TLS version by lingyicute · Pull Request #24230 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117724549028335518"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>how do you think we should specify an empty field name in a #curl…</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117724403288879476.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117724403288879476</guid><pubDate>Thu, 03 Dec 2026 21:03:57 +0000</pubDate><description>&lt;p&gt;how do you think we should specify an empty field name in a &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; HTTP multipart formpost?&lt;/p&gt;&lt;p&gt;&lt;a href="https://curl.se/mail/archive-2026-12/0000.html" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;curl.se/mail/archive-2026-12/0&lt;/span&gt;&lt;span class="invisible"&gt;000.html&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://curl.se/mail/archive-2026-12/0000.html"&gt;curl: empty name in a multipart formpost&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117724403288879476"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;how do you think we should specify an empty field name in a &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; HTTP multipart formpost?&lt;/p&gt;&lt;p&gt;&lt;a href="https://curl.se/mail/archive-2026-12/0000.html" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;curl.se/mail/archive-2026-12/0&lt;/span&gt;&lt;span class="invisible"&gt;000.html&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://curl.se/mail/archive-2026-12/0000.html"&gt;curl: empty name in a multipart formpost&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117724403288879476"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>The beauty of handling LOW and MED severity #curl issues in the…</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117721655812267077.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117721655812267077</guid><pubDate>Thu, 03 Dec 2026 09:25:14 +0000</pubDate><description>&lt;p&gt;The beauty of handling LOW and MED severity &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; issues in the public is that we can already now, before the pending release next week, show you how the list of vulns affecting the previous release looks like for the moment:&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/652/872/948/989/original/42ad87b617c01f1c.png" alt="CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702"&gt;&lt;figcaption&gt;CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/652/872/948/989/original/42ad87b617c01f1c.png"&gt;CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721655812267077"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;The beauty of handling LOW and MED severity &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; issues in the public is that we can already now, before the pending release next week, show you how the list of vulns affecting the previous release looks like for the moment:&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/652/872/948/989/original/42ad87b617c01f1c.png" alt="CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702"&gt;&lt;figcaption&gt;CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/652/872/948/989/original/42ad87b617c01f1c.png"&gt;CVE-2026-111480
+CVE-2026-111481
+CVE-2026-111482
+CVE-2026-111483
+CVE-2026-111484
+CVE-2026-111878
+CVE-2026-111950
+CVE-2026-111951
+CVE-2026-111952
+CVE-2026-111953
+CVE-2026-111954
+CVE-2026-115528
+CVE-2026-115529
+CVE-2026-124332
+CVE-2026-124333
+CVE-2026-124334
+CVE-2026-124335
+CVE-2026-125700
+CVE-2026-125701
+CVE-2026-125702&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721655812267077"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>Welcome zibuyu as #curl commit author 1610:</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117721519655298086.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117721519655298086</guid><pubDate>Thu, 03 Dec 2026 08:50:36 +0000</pubDate><description>&lt;p&gt;Welcome zibuyu as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1610: &lt;a href="https://github.com/curl/curl/issues/24209" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;209&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24209"&gt;wolfssl: verify the hostname when peer verification is disabled by LUX-ETVERITAS · Pull Request #24209 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721519655298086"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;Welcome zibuyu as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1610: &lt;a href="https://github.com/curl/curl/issues/24209" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;209&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24209"&gt;wolfssl: verify the hostname when peer verification is disabled by LUX-ETVERITAS · Pull Request #24209 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721519655298086"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>RE:  GitHub, already clearly incapable of handling CVE ID handouts,…</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117721198777541525.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117721198777541525</guid><pubDate>Thu, 03 Dec 2026 07:29:00 +0000</pubDate><description>&lt;p class="quote-inline"&gt;RE: &lt;a href="https://mastodon.social/@hugovk/117721120803635510" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;mastodon.social/@hugovk/117721&lt;/span&gt;&lt;span class="invisible"&gt;120803635510&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GitHub, already clearly incapable of handling CVE ID handouts, decides to make the situation even worse.&lt;/p&gt;&lt;p&gt;My advice remains: consider becoming a CNA yourself. At least if you use more than just a handful of CVEs per year.&lt;/p&gt;
+&lt;h2&gt;Quoted post&lt;/h2&gt;&lt;p class="byline"&gt;&lt;a class="p-author" href="https://mastodon.social/@hugovk"&gt;Hugo van Kemenade&lt;/a&gt; · &lt;time class="dt-published" datetime="2026-12-03T07:09:10.547Z"&gt;2026-12-03&lt;/time&gt;&lt;/p&gt;
+&lt;p&gt;We had 18 CVE numbers assigned by &lt;a href="https://mastodon.social/tags/GitHub" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;GitHub&lt;/span&gt;&lt;/a&gt; for GHSAs today (some ~77 days after the request).&lt;/p&gt;&lt;p&gt;However, we had requested CVEs for three GHSAs, but then decided to close them and handle as regular bugs. Yet GitHub still assigned CVEs to the closed GHSAs &amp;quot;after reviewing it for compliance with CVE rules&amp;quot;.&lt;/p&gt;&lt;p&gt;I&amp;#39;ve emailed GitHub&amp;#39;s CNA contact to say we do not intend to publish these advisories and to ask them to reject the CVE ID so they don&amp;#39;t remain reserved against our project.&lt;/p&gt;&lt;p&gt;&lt;a href="https://mastodon.social/tags/GHSA" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;GHSA&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/security" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;security&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/060/099/204/902/original/acc00f0db17ef87f.png" alt="hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/060/099/204/902/original/acc00f0db17ef87f.png"&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/085/075/811/133/original/9cf86874cae0d4e6.png" alt="hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/085/075/811/133/original/9cf86874cae0d4e6.png"&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/096/971/746/154/original/b983dd54414e3b09.png" alt="radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/096/971/746/154/original/b983dd54414e3b09.png"&gt;radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@hugovk/117721120803635510"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721198777541525"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p class="quote-inline"&gt;RE: &lt;a href="https://mastodon.social/@hugovk/117721120803635510" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;mastodon.social/@hugovk/117721&lt;/span&gt;&lt;span class="invisible"&gt;120803635510&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;GitHub, already clearly incapable of handling CVE ID handouts, decides to make the situation even worse.&lt;/p&gt;&lt;p&gt;My advice remains: consider becoming a CNA yourself. At least if you use more than just a handful of CVEs per year.&lt;/p&gt;
+&lt;h2&gt;Quoted post&lt;/h2&gt;&lt;p class="byline"&gt;&lt;a class="p-author" href="https://mastodon.social/@hugovk"&gt;Hugo van Kemenade&lt;/a&gt; · &lt;time class="dt-published" datetime="2026-12-03T07:09:10.547Z"&gt;2026-12-03&lt;/time&gt;&lt;/p&gt;
+&lt;p&gt;We had 18 CVE numbers assigned by &lt;a href="https://mastodon.social/tags/GitHub" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;GitHub&lt;/span&gt;&lt;/a&gt; for GHSAs today (some ~77 days after the request).&lt;/p&gt;&lt;p&gt;However, we had requested CVEs for three GHSAs, but then decided to close them and handle as regular bugs. Yet GitHub still assigned CVEs to the closed GHSAs &amp;quot;after reviewing it for compliance with CVE rules&amp;quot;.&lt;/p&gt;&lt;p&gt;I&amp;#39;ve emailed GitHub&amp;#39;s CNA contact to say we do not intend to publish these advisories and to ask them to reject the CVE ID so they don&amp;#39;t remain reserved against our project.&lt;/p&gt;&lt;p&gt;&lt;a href="https://mastodon.social/tags/GHSA" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;GHSA&lt;/span&gt;&lt;/a&gt; &lt;a href="https://mastodon.social/tags/security" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;security&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/060/099/204/902/original/acc00f0db17ef87f.png" alt="hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/060/099/204/902/original/acc00f0db17ef87f.png"&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Thanks for the report.
+
+Closing as not a security issue. The trigger is the mode argument the calling application chooses, not anything in an image file, as your report notes. Image.point() already documents that mode only supports L or P sources with a 1 output, or an I source with an L output, so I;16 is documented-unsupported input.
+
+A crash on an unsupported argument is an ordinary bug, so please open a public issue or PR.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/085/075/811/133/original/9cf86874cae0d4e6.png" alt="hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/085/075/811/133/original/9cf86874cae0d4e6.png"&gt;hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Closing per python-pillow/Pillow/security/advisories/GHSA-snip#advisory-comment-snip, this can be a public fix.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://files.mastodon.social/media_attachments/files/117/721/096/971/746/154/original/b983dd54414e3b09.png" alt="radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability."&gt;&lt;figcaption&gt;radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;p&gt;&lt;a href="https://files.mastodon.social/media_attachments/files/117/721/096/971/746/154/original/b983dd54414e3b09.png"&gt;radarhere commented on Sep 28
+
+The attack requires local access to write to the Windows clipboard (any process on the same desktop session)
+
+This seems unlikely to me, or at least a separate security issue.
+
+I think this is a situation for us to address, but I&amp;#x27;m not convinced it is worth an independent CVE.
+
+radarhere closed this on Sep 29
+
+radarhere commented on Sep 29
+
+I&amp;#x27;ve created #10078
+
+@aclark4life aclark4life reopened this on Oct 12
+@aclark4life aclark4life accepted this report on Oct 12
+@aclark4life aclark4life requested a CVE on Oct 12
+snip accepted credit on Oct 12
+hugovk closed this on Oct 16
+
+hugovk commented on Oct 16
+
+Likely unintentionally re-opened.
+
+github-staff assigned CVE-2026-snip 9 hours ago
+
+github-staff commented 9 hours ago
+
+GitHub has issued CVE-2026-snip for this Security Advisory after reviewing it for compliance with CVE rules. Once your Security Advisory is published, we&amp;#x27;ll publish the CVE record to the CVE List. At that time, if your package is in a supported ecosystem, we&amp;#x27;ll also publish an advisory in the global GitHub Advisory Database and send security alerts to affected repositories.
+
+Thank you for making the open source ecosystem more secure by fixing and responsibly disclosing this vulnerability.&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@hugovk/117721120803635510"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721198777541525"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>Welcome Aditya Merchant as #curl commit author 1609:</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117721182384853815.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117721182384853815</guid><pubDate>Thu, 03 Dec 2026 07:24:50 +0000</pubDate><description>&lt;p&gt;Welcome Aditya Merchant as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1609: &lt;a href="https://github.com/curl/curl/issues/24241" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;241&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24241"&gt;CURLOPT_FRESH_CONNECT: clarify that it only affects the first request by adios-404 · Pull Request #24241 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721182384853815"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;Welcome Aditya Merchant as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1609: &lt;a href="https://github.com/curl/curl/issues/24241" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;241&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24241"&gt;CURLOPT_FRESH_CONNECT: clarify that it only affects the first request by adios-404 · Pull Request #24241 · curl/curl&lt;/a&gt;&lt;/p&gt;
+&lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117721182384853815"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</content:encoded></item><item><title>Welcome Ilia Alshanetsky as #curl commit author 1608:</title><dc:creator>daniel:// stenberg://</dc:creator><link>https://jeangnc.github.io/mastodon-reader-feeds/posts/mastodon.social/117717039766917587.html</link><guid isPermaLink="false">urn:mastodon:mastodon.social:117717039766917587</guid><pubDate>Wed, 02 Dec 2026 13:51:18 +0000</pubDate><description>&lt;p&gt;Welcome Ilia Alshanetsky as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1608: &lt;a href="https://github.com/curl/curl/issues/24220" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;220&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24220"&gt;tool: honor max-time while reading upload stdin by iliaal · Pull Request #24220 · curl/curl&lt;/a&gt;&lt;/p&gt;
 &lt;footer&gt;&lt;p&gt;&lt;a href="https://mastodon.social/@bagder/117717039766917587"&gt;Original Mastodon post&lt;/a&gt;&lt;/p&gt;&lt;/footer&gt;</description><content:encoded>&lt;p&gt;Welcome Ilia Alshanetsky as &lt;a href="https://mastodon.social/tags/curl" class="mention hashtag" rel="tag"&gt;#&lt;span&gt;curl&lt;/span&gt;&lt;/a&gt; commit author 1608: &lt;a href="https://github.com/curl/curl/issues/24220" target="_blank" rel="nofollow noopener" translate="no"&gt;&lt;span class="invisible"&gt;https://&lt;/span&gt;&lt;span class="ellipsis"&gt;github.com/curl/curl/issues/24&lt;/span&gt;&lt;span class="invisible"&gt;220&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/curl/curl/issues/24220"&gt;tool: honor max-time while reading upload stdin by iliaal · Pull Request #24220 · curl/curl&lt;/a&gt;&lt;/p&gt;

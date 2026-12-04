@@ -4,7 +4,7 @@
     "name": "@robpike.io",
     "user": "robpike"
   },
-  "last_success": "2026-12-03",
+  "last_success": "2026-12-04",
   "posts": {
     "cosocial.ca/117260147453883348": {
       "host": "cosocial.ca",
@@ -528,7 +528,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -545,7 +545,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -625,7 +625,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -642,7 +642,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -690,7 +690,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235425,
+              "followers_count": 235493,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -705,7 +705,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13769,
+              "statuses_count": 13781,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -828,7 +828,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -845,7 +845,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -925,7 +925,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -942,7 +942,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -997,15 +997,15 @@
                 {
                   "name": "Website",
                   "value": "<a href=\"https://filippo.io\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">filippo.io</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-02T20:36:45.324+00:00"
+                  "verified_at": "2026-12-04T02:47:05.100+00:00"
                 },
                 {
                   "name": "GitHub",
                   "value": "<a href=\"https://github.com/FiloSottile\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/FiloSottile</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-02T20:36:45.881+00:00"
+                  "verified_at": "2026-12-04T02:47:05.579+00:00"
                 }
               ],
-              "followers_count": 14058,
+              "followers_count": 14239,
               "following_count": 36,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/076/404/565/444/923/original/69d26800c3bc0476.jpg",
@@ -1020,7 +1020,7 @@
               "show_featured": false,
               "show_media": false,
               "show_media_replies": true,
-              "statuses_count": 1142,
+              "statuses_count": 1144,
               "uri": "https://abyssdomain.expert/users/filippo",
               "url": "https://abyssdomain.expert/@filippo",
               "username": "filippo"
@@ -1136,7 +1136,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1153,7 +1153,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1233,7 +1233,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1250,7 +1250,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1330,7 +1330,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1347,7 +1347,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1427,7 +1427,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1444,7 +1444,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1550,7 +1550,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1567,7 +1567,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1673,7 +1673,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1690,7 +1690,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1770,7 +1770,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1787,7 +1787,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1893,7 +1893,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -1910,7 +1910,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -1990,7 +1990,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2007,7 +2007,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2039,7 +2039,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 59,
+        "reblogs_count": 58,
         "replies_count": 3,
         "sensitive": false,
         "spoiler_text": "",
@@ -2087,7 +2087,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2104,7 +2104,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2184,7 +2184,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2201,7 +2201,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2300,7 +2300,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2317,7 +2317,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2365,7 +2365,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235425,
+              "followers_count": 235493,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -2380,7 +2380,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13769,
+              "statuses_count": 13781,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -2503,7 +2503,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2520,7 +2520,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2725,7 +2725,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2742,7 +2742,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2847,7 +2847,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 15154,
+          "followers_count": 15164,
           "following_count": 43,
           "group": false,
           "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
@@ -2864,7 +2864,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 273,
+          "statuses_count": 275,
           "uri": "https://cosocial.ca/ap/users/116797067566758377",
           "url": "https://cosocial.ca/@robpike",
           "username": "robpike"
@@ -2897,7 +2897,7 @@
         "created_at": "2026-12-01T00:19:37.432Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 57,
+        "favourites_count": 58,
         "id": "117708185759195667",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -2925,9 +2925,106 @@
         "url": "https://cosocial.ca/@robpike/117708185759195667",
         "visibility": "public"
       }
+    },
+    "cosocial.ca/117720893965227339": {
+      "host": "cosocial.ca",
+      "status": {
+        "account": {
+          "acct": "robpike",
+          "avatar": "https://m.f-h.co/cosocial-ca/accounts/avatars/116/797/067/566/758/377/original/4893f93c7489bb10.png",
+          "avatar_description": "",
+          "avatar_static": "https://m.f-h.co/cosocial-ca/accounts/avatars/116/797/067/566/758/377/original/4893f93c7489bb10.png",
+          "bot": false,
+          "created_at": "2026-06-23T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "@robpike.io",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "GitHub",
+              "value": "github.com/robpike",
+              "verified_at": null
+            },
+            {
+              "name": "Web",
+              "value": "herpolhode.com/rob",
+              "verified_at": null
+            },
+            {
+              "name": "BlueSky",
+              "value": "@robpike.io",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 15164,
+          "following_count": 43,
+          "group": false,
+          "header": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
+          "header_description": "",
+          "header_static": "https://m.f-h.co/cosocial-ca/accounts/headers/116/797/067/566/758/377/original/993eecd625b69755.jpeg",
+          "hide_collections": null,
+          "id": "116797067566758377",
+          "indexable": true,
+          "last_status_at": "2026-12-03",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>Long career as a dilettante at Bell Labs Research and Google, mostly building weird stuff no one uses, but occasionally getting it right, such as with UTF-8 and Go.</p><p>Also: tootfinder</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 275,
+          "uri": "https://cosocial.ca/ap/users/116797067566758377",
+          "url": "https://cosocial.ca/@robpike",
+          "username": "robpike"
+        },
+        "application": {
+          "name": "Phanpy",
+          "website": "https://phanpy.social"
+        },
+        "card": null,
+        "content": "<p>Modern technology&#39;s business model: breaking things for everyone so we can get rich by saying we&#39;ll fix them.</p>",
+        "created_at": "2026-12-03T06:11:29.268Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 232,
+        "id": "117720893965227339",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 4,
+        "reblog": null,
+        "reblogs_count": 170,
+        "replies_count": 11,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [],
+        "uri": "https://cosocial.ca/ap/users/116797067566758377/statuses/117720893965227339",
+        "url": "https://cosocial.ca/@robpike/117720893965227339",
+        "visibility": "public"
+      }
     }
   },
   "sources": {
-    "robpike@cosocial.ca": "117708185759195667"
+    "robpike@cosocial.ca": "117720893965227339"
   }
 }
