@@ -4,7 +4,7 @@
     "name": "@robpike.io",
     "user": "robpike"
   },
-  "last_success": "2026-12-05",
+  "last_success": "2026-12-06",
   "posts": {
     "cosocial.ca/117260147453883348": {
       "host": "cosocial.ca",
@@ -690,7 +690,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235573,
+              "followers_count": 235749,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -759,7 +759,7 @@
             },
             "quotes_count": 5,
             "reblog": null,
-            "reblogs_count": 200,
+            "reblogs_count": 199,
             "replies_count": 4,
             "sensitive": false,
             "spoiler_text": "",
@@ -1005,7 +1005,7 @@
                   "verified_at": "2026-12-05T03:04:38.987+00:00"
                 }
               ],
-              "followers_count": 14446,
+              "followers_count": 14447,
               "following_count": 36,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/076/404/565/444/923/original/69d26800c3bc0476.jpg",
@@ -1020,7 +1020,7 @@
               "show_featured": false,
               "show_media": false,
               "show_media_replies": true,
-              "statuses_count": 1152,
+              "statuses_count": 1153,
               "uri": "https://abyssdomain.expert/users/filippo",
               "url": "https://abyssdomain.expert/@filippo",
               "username": "filippo"
@@ -2365,7 +2365,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 235573,
+              "followers_count": 235749,
               "following_count": 6,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/272/491/897/322/318/original/fa3bd2f9b19b6e4c.jpg",
@@ -2994,7 +2994,7 @@
         "created_at": "2026-12-03T06:11:29.268Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 243,
+        "favourites_count": 244,
         "id": "117720893965227339",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,

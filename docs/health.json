@@ -1,43 +1,43 @@
 {
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-06",
   "sources": {
     "bagder": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
-      "posts": 147
+      "posts": 148
     },
     "dhh": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 0
     },
     "matz": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 20
     },
     "mitchellh": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 26
     },
     "rms": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 291
     },
     "robpike": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 25
     },
     "rsc": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 20
     },
     "tenderlove": {
-      "last_success": "2026-12-05",
+      "last_success": "2026-12-06",
       "ok": true,
       "posts": 20
     }
