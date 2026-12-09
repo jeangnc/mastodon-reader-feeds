@@ -4,7 +4,7 @@
     "name": "@robpike.io",
     "user": "robpike"
   },
-  "last_success": "2026-12-08",
+  "last_success": "2026-12-09",
   "posts": {
     "cosocial.ca/117260147453883348": {
       "host": "cosocial.ca",
@@ -705,7 +705,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13823,
+              "statuses_count": 13825,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -740,11 +740,11 @@
                   }
                 },
                 "preview_remote_url": null,
-                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/389/907/322/651/647/small/90ddc6429452c77f.jpeg",
+                "preview_url": "https://cosocial.ca/media_proxy/117389907322651647/small",
                 "remote_url": "https://files.mastodon.social/media_attachments/files/117/389/906/198/087/836/original/3aaf31f232b149d0.jpeg",
                 "text_url": null,
                 "type": "image",
-                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/389/907/322/651/647/original/90ddc6429452c77f.jpeg"
+                "url": "https://cosocial.ca/media_proxy/117389907322651647/original"
               }
             ],
             "mentions": [],
@@ -997,15 +997,15 @@
                 {
                   "name": "Website",
                   "value": "<a href=\"https://filippo.io\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">filippo.io</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-07T21:32:02.564+00:00"
+                  "verified_at": "2026-12-09T01:00:30.822+00:00"
                 },
                 {
                   "name": "GitHub",
                   "value": "<a href=\"https://github.com/FiloSottile\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/FiloSottile</span><span class=\"invisible\"></span></a>",
-                  "verified_at": "2026-12-07T21:32:03.145+00:00"
+                  "verified_at": "2026-12-09T01:00:31.388+00:00"
                 }
               ],
-              "followers_count": 14631,
+              "followers_count": 14644,
               "following_count": 36,
               "group": false,
               "header": "https://m.f-h.co/cosocial-ca/cache/accounts/headers/110/076/404/565/444/923/original/69d26800c3bc0476.jpg",
@@ -2234,7 +2234,7 @@
         "created_at": "2026-11-03T05:05:19.308Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 38,
+        "favourites_count": 39,
         "id": "117550764477485879",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -2380,7 +2380,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13823,
+              "statuses_count": 13825,
               "uri": "https://mastodon.social/users/arstechnica",
               "url": "https://mastodon.social/@arstechnica",
               "username": "arstechnica"
@@ -2415,11 +2415,11 @@
                   }
                 },
                 "preview_remote_url": null,
-                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/small/80ded1b04efe7766.jpg",
+                "preview_url": "https://cosocial.ca/media_proxy/117617678520175254/small",
                 "remote_url": "https://files.mastodon.social/media_attachments/files/117/617/677/747/936/478/original/6a440aff6518a373.jpg",
                 "text_url": null,
                 "type": "image",
-                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/original/80ded1b04efe7766.jpg"
+                "url": "https://cosocial.ca/media_proxy/117617678520175254/original"
               }
             ],
             "mentions": [],
@@ -2628,11 +2628,11 @@
                   }
                 },
                 "preview_remote_url": null,
-                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/small/03c886b05d89a81f.png",
+                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/small/748ab884e4d12eb5.png",
                 "remote_url": "https://media.infosec.exchange/infosec.exchange/media_attachments/files/117/667/716/999/660/527/original/8501486262c675ce.png",
                 "text_url": null,
                 "type": "image",
-                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/original/03c886b05d89a81f.png"
+                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/original/748ab884e4d12eb5.png"
               }
             ],
             "mentions": [],
