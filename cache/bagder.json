@@ -4,7 +4,7 @@
     "name": "daniel:// stenberg://",
     "user": "bagder"
   },
-  "last_success": "2026-12-11",
+  "last_success": "2026-12-12",
   "posts": {
     "mastodon.social/117551753117506903": {
       "host": "mastodon.social",
@@ -19604,7 +19604,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -19613,7 +19613,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -19621,7 +19621,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -19731,7 +19731,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -19740,7 +19740,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -19748,7 +19748,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -19858,7 +19858,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -19867,7 +19867,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -19875,7 +19875,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -19985,7 +19985,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -19994,7 +19994,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20002,7 +20002,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20016,7 +20016,7 @@
         "created_at": "2026-12-10T08:54:27.089Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 111,
+        "favourites_count": 116,
         "id": "117761170936564801",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -20117,7 +20117,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20126,7 +20126,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20134,7 +20134,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20249,7 +20249,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20258,7 +20258,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20266,7 +20266,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20324,7 +20324,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 56716,
+              "followers_count": 56741,
               "following_count": 286,
               "group": false,
               "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20333,7 +20333,7 @@
               "hide_collections": false,
               "id": "39207",
               "indexable": true,
-              "last_status_at": "2026-12-11",
+              "last_status_at": "2026-12-12",
               "locked": false,
               "noindex": false,
               "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20341,7 +20341,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13603,
+              "statuses_count": 13604,
               "uri": "https://mastodon.social/users/bagder",
               "url": "https://mastodon.social/@bagder",
               "username": "bagder"
@@ -20355,7 +20355,7 @@
             "created_at": "2026-12-10T08:54:27.089Z",
             "edited_at": null,
             "emojis": [],
-            "favourites_count": 111,
+            "favourites_count": 116,
             "id": "117761170936564801",
             "in_reply_to_account_id": null,
             "in_reply_to_id": null,
@@ -20477,7 +20477,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20486,7 +20486,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20494,7 +20494,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20508,7 +20508,7 @@
         "created_at": "2026-12-10T09:43:11.171Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 20,
+        "favourites_count": 21,
         "id": "117761362569723926",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -20579,7 +20579,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20588,7 +20588,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20596,7 +20596,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20706,7 +20706,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20715,7 +20715,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20723,7 +20723,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20838,7 +20838,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20847,7 +20847,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20855,7 +20855,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -20970,7 +20970,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -20979,7 +20979,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -20987,7 +20987,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21092,7 +21092,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21101,7 +21101,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21109,7 +21109,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21189,7 +21189,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21198,7 +21198,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21206,7 +21206,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21305,7 +21305,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21314,7 +21314,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21322,7 +21322,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21432,7 +21432,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21441,7 +21441,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21449,7 +21449,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21559,7 +21559,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21568,7 +21568,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21576,7 +21576,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21680,7 +21680,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21689,7 +21689,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21697,7 +21697,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21729,7 +21729,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 1,
+        "reblogs_count": 2,
         "replies_count": 0,
         "sensitive": false,
         "spoiler_text": "",
@@ -21777,7 +21777,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21786,7 +21786,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21794,7 +21794,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21827,7 +21827,7 @@
         "created_at": "2026-12-11T10:38:23.969Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 74,
+        "favourites_count": 79,
         "id": "117767241987273696",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -21845,7 +21845,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 69,
+        "reblogs_count": 72,
         "replies_count": 4,
         "sensitive": false,
         "spoiler_text": "",
@@ -21893,7 +21893,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -21902,7 +21902,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -21910,7 +21910,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -21924,7 +21924,7 @@
         "created_at": "2026-12-11T15:36:01.635Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 19,
+        "favourites_count": 24,
         "id": "117768412304409170",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -21943,7 +21943,7 @@
         "quotes_count": 0,
         "reblog": null,
         "reblogs_count": 3,
-        "replies_count": 4,
+        "replies_count": 5,
         "sensitive": false,
         "spoiler_text": "",
         "tagged_collections": [],
@@ -21995,7 +21995,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 56716,
+          "followers_count": 56741,
           "following_count": 286,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -22004,7 +22004,7 @@
           "hide_collections": false,
           "id": "39207",
           "indexable": true,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>I write curl. I don&#39;t know anything.</p>",
@@ -22012,7 +22012,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13603,
+          "statuses_count": 13604,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -22045,7 +22045,7 @@
         "created_at": "2026-12-11T15:38:57.355Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 33,
+        "favourites_count": 45,
         "id": "117768423823864155",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -22063,7 +22063,7 @@
         },
         "quotes_count": 3,
         "reblog": null,
-        "reblogs_count": 8,
+        "reblogs_count": 15,
         "replies_count": 8,
         "sensitive": false,
         "spoiler_text": "",
