@@ -4,7 +4,7 @@
     "name": "Mitchell Hashimoto",
     "user": "mitchellh"
   },
-  "last_success": "2026-12-12",
+  "last_success": "2026-12-13",
   "posts": {
     "hachyderm.io/117108873196299801": {
       "host": "hachyderm.io",
@@ -1247,7 +1247,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1256,7 +1256,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1264,7 +1264,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -1322,7 +1322,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 9103,
+              "followers_count": 9110,
               "following_count": 56,
               "group": false,
               "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1331,7 +1331,7 @@
               "hide_collections": false,
               "id": "109536300043773357",
               "indexable": false,
-              "last_status_at": "2026-12-11",
+              "last_status_at": "2026-12-12",
               "locked": false,
               "noindex": false,
               "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1339,7 +1339,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 1073,
+              "statuses_count": 1074,
               "uri": "https://hachyderm.io/users/mitchellh",
               "url": "https://hachyderm.io/@mitchellh",
               "username": "mitchellh"
@@ -1541,7 +1541,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1550,7 +1550,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1558,7 +1558,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -1616,7 +1616,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 9103,
+              "followers_count": 9110,
               "following_count": 56,
               "group": false,
               "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1625,7 +1625,7 @@
               "hide_collections": false,
               "id": "109536300043773357",
               "indexable": false,
-              "last_status_at": "2026-12-11",
+              "last_status_at": "2026-12-12",
               "locked": false,
               "noindex": false,
               "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1633,7 +1633,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 1073,
+              "statuses_count": 1074,
               "uri": "https://hachyderm.io/users/mitchellh",
               "url": "https://hachyderm.io/@mitchellh",
               "username": "mitchellh"
@@ -1835,7 +1835,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1844,7 +1844,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1852,7 +1852,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -1957,7 +1957,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -1966,7 +1966,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -1974,7 +1974,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2079,7 +2079,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2088,7 +2088,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2096,7 +2096,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2227,7 +2227,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2236,7 +2236,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2244,7 +2244,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2343,7 +2343,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2352,7 +2352,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2360,7 +2360,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2440,7 +2440,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2449,7 +2449,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2457,7 +2457,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2588,7 +2588,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2597,7 +2597,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2605,7 +2605,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2711,7 +2711,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2720,7 +2720,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2728,7 +2728,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2808,7 +2808,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2817,7 +2817,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2825,7 +2825,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -2924,7 +2924,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -2933,7 +2933,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -2941,7 +2941,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3040,7 +3040,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3049,7 +3049,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3057,7 +3057,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3162,7 +3162,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3171,7 +3171,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3179,7 +3179,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3278,7 +3278,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3287,7 +3287,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3295,7 +3295,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3426,7 +3426,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3435,7 +3435,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3443,7 +3443,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3501,7 +3501,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 9103,
+              "followers_count": 9110,
               "following_count": 56,
               "group": false,
               "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3510,7 +3510,7 @@
               "hide_collections": false,
               "id": "109536300043773357",
               "indexable": false,
-              "last_status_at": "2026-12-11",
+              "last_status_at": "2026-12-12",
               "locked": false,
               "noindex": false,
               "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3518,7 +3518,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 1073,
+              "statuses_count": 1074,
               "uri": "https://hachyderm.io/users/mitchellh",
               "url": "https://hachyderm.io/@mitchellh",
               "username": "mitchellh"
@@ -3670,7 +3670,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3679,7 +3679,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3687,7 +3687,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3794,7 +3794,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3803,7 +3803,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3811,7 +3811,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3825,7 +3825,7 @@
         "created_at": "2026-12-09T02:29:00.244Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 127,
+        "favourites_count": 128,
         "id": "117753992986172976",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -3891,7 +3891,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 9103,
+          "followers_count": 9110,
           "following_count": 56,
           "group": false,
           "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
@@ -3900,7 +3900,7 @@
           "hide_collections": false,
           "id": "109536300043773357",
           "indexable": false,
-          "last_status_at": "2026-12-11",
+          "last_status_at": "2026-12-12",
           "locked": false,
           "noindex": false,
           "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
@@ -3908,7 +3908,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 1073,
+          "statuses_count": 1074,
           "uri": "https://hachyderm.io/users/mitchellh",
           "url": "https://hachyderm.io/@mitchellh",
           "username": "mitchellh"
@@ -3969,9 +3969,131 @@
         "url": "https://hachyderm.io/@mitchellh/117763969082802594",
         "visibility": "public"
       }
+    },
+    "hachyderm.io/117775607707929075": {
+      "host": "hachyderm.io",
+      "status": {
+        "account": {
+          "acct": "mitchellh",
+          "avatar": "https://media.hachyderm.io/accounts/avatars/109/536/300/043/773/357/original/b96ea497af143355.png",
+          "avatar_description": "",
+          "avatar_static": "https://media.hachyderm.io/accounts/avatars/109/536/300/043/773/357/original/b96ea497af143355.png",
+          "bot": false,
+          "created_at": "2022-12-18T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "Mitchell Hashimoto",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "Website",
+              "value": "<a href=\"https://mitchellh.com\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">mitchellh.com</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-12-18T19:41:39.630+00:00"
+            },
+            {
+              "name": "GitHub",
+              "value": "<a href=\"https://github.com/mitchellh\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/mitchellh</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-04T04:24:45.982+00:00"
+            },
+            {
+              "name": "Email",
+              "value": "m@mitchellh.com",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 9110,
+          "following_count": 56,
+          "group": false,
+          "header": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
+          "header_description": "",
+          "header_static": "https://media.hachyderm.io/accounts/headers/109/536/300/043/773/357/original/981579b516daed7f.png",
+          "hide_collections": false,
+          "id": "109536300043773357",
+          "indexable": false,
+          "last_status_at": "2026-12-12",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>Co-founder of Superlogical. Creator of Ghostty. 👻 Prev founded HashiCorp, created Vagrant, Terraform, Vault, and others.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 1074,
+          "uri": "https://hachyderm.io/users/mitchellh",
+          "url": "https://hachyderm.io/@mitchellh",
+          "username": "mitchellh"
+        },
+        "application": {
+          "name": "Ivory for Mac",
+          "website": "https://tapbots.com/"
+        },
+        "card": {
+          "author_name": "justinmk",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "justinmk",
+              "url": ""
+            }
+          ],
+          "blurhash": "UXRMe;R*kA%M%Mt7ahofkCxuWARj~qV[WCRj",
+          "description": "rebase / continuation of #39773\n\n\nclose feat(terminal): replace libvterm with libghostty-vt #39773\nclose build: add libghostty-vt #38408 (this PR is based on it, so s/o to @dundargoc for getting th...",
+          "embed_url": "",
+          "height": 339,
+          "html": "",
+          "image": "https://media.hachyderm.io/cache/preview_cards/images/057/287/881/original/6ada1b293063cbc2.png",
+          "image_description": "rebase / continuation of #39773\n\n\nclose feat(terminal): replace libvterm with libghostty-vt #39773\nclose build: add libghostty-vt #38408 (this PR is based on it, so s/o to @dundargoc for getting th...",
+          "language": "en",
+          "provider_name": "GitHub",
+          "provider_url": "",
+          "published_at": null,
+          "title": "feat(terminal): replace libvterm with libghostty-vt by justinmk · Pull Request #43184 · neovim/neovim",
+          "type": "link",
+          "url": "https://github.com/neovim/neovim/pull/43184",
+          "width": 678
+        },
+        "content": "<p>Neovim’s terminal is now powered by libghostty! <a href=\"https://github.com/neovim/neovim/pull/43184\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">github.com/neovim/neovim/pull/</span><span class=\"invisible\">43184</span></a> This resolves dozens of Neovim issues and dramatically improves terminal capabilities and performance in Neovim.</p><p>This was an 18 month effort led by the Neovim project in collaboration with the Ghostty project and I’m ecstatic to see it over the finish line.</p><p>Neovim was the first major existing project to look into libghostty seriously, many months before any tagged release (actually, before we even started extracting libghostty). </p><p>They brought up dozens of issues with the Ghostty project that blocked their adoption and pushed us hard towards excellence.</p><p>We worked together to resolve those and made libghostty better for everyone. A really great example of positive engagement. Thanks Neovim. cc </p><p>Integrations like the JetBrains one shipped before Neovim but JetBrains (and others) were only able to be successful thanks to the critical feedback given by projects such as Neovim.</p><p>There were others, too, but Neovim was definitely the biggest most legacy codebase with the most users.</p>",
+        "created_at": "2026-12-12T22:05:54.724Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 48,
+        "id": "117775607707929075",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 18,
+        "replies_count": 1,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [],
+        "uri": "https://hachyderm.io/users/mitchellh/statuses/117775607707929075",
+        "url": "https://hachyderm.io/@mitchellh/117775607707929075",
+        "visibility": "public"
+      }
     }
   },
   "sources": {
-    "mitchellh@hachyderm.io": "117763969082802594"
+    "mitchellh@hachyderm.io": "117775607707929075"
   }
 }
