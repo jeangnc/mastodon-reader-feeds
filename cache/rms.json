@@ -4,7 +4,7 @@
     "name": "Richard Stallman",
     "user": "rms"
   },
-  "last_success": "2026-12-15",
+  "last_success": "2026-12-16",
   "posts": {
     "mastodon.xyz/117539115199619282": {
       "host": "mastodon.xyz",
@@ -36377,7 +36377,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36395,7 +36395,26 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "",
+          "author_url": "",
+          "authors": [],
+          "blurhash": null,
+          "description": "",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": null,
+          "provider_name": "",
+          "provider_url": "",
+          "published_at": null,
+          "title": "CAPTCHA check",
+          "type": "link",
+          "url": "https://actionnetwork.org/letters/keep-voughts-deputy-out-of-the-goa?nowrapper=true",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://actionnetwork.org/letters/keep-voughts-deputy-out-of-the-goa?nowrapper=true\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">actionnetwork.org/letters/keep</span><span class=\"invisible\">-voughts-deputy-out-of-the-goa?nowrapper=true</span></a><br /><a href=\"https://stallman.org/actionnetwork-letter-instructions.html\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/actionnetwork-let</span><span class=\"invisible\">ter-instructions.html</span></a></p><p>US citizens: call on your senators to reject Eric Ueland as head of the Government Accountability Office. His recent activity has included defiance of the GAO and attempts to corrupt it. See the instructions for how to sign this letter campaign without running any nonfree JavaScript code--not trivial, but not hard. US citizens: Join with this</p>",
         "created_at": "2026-12-14T06:12:36.339Z",
         "edited_at": null,
@@ -36452,7 +36471,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36527,7 +36546,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36545,7 +36564,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Samuel Moyn",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Samuel Moyn",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "The task now is to stop mourning the old order and build the foundations of the new multipolar world",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-07-29T10:00:30.000Z",
+          "title": "What should replace the American-led world order?",
+          "type": "link",
+          "url": "https://www.theguardian.com/commentisfree/2026/jul/29/us-decline-world-order-replacement",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://www.theguardian.com/commentisfree/2026/jul/29/us-decline-world-order-replacement\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/commentisfree/</span><span class=\"invisible\">2026/jul/29/us-decline-world-order-replacement</span></a><br /><a href=\"https://stallman.org/glossary.html#wrecker\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/glossary.html#wre</span><span class=\"invisible\">cker</span></a><br /><a href=\"https://stallman.org/antiglossary.html#globalsouth\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/antiglossary.html</span><span class=\"invisible\">#globalsouth</span></a></p><p>Proposing a simple peace-oriented international order to replace the old &quot;rules-based international order&quot;, which was never fully implemented and which the wrecker is now biting and shaking to death. I have to reproach the use of the faux-regional-nationalist term &quot;global south&quot;. &quot;Rich vs poor&quot; is a</p>",
         "created_at": "2026-12-14T06:34:45.662Z",
         "edited_at": null,
@@ -36602,7 +36646,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36677,7 +36721,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36695,7 +36739,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "George Monbiot",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "George Monbiot",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rules, says Guardian columnist George Monbiot",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-09T07:00:02.000Z",
+          "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along",
+          "type": "link",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+          "width": 0
+        },
         "content": "<p><a href=\"https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/commentisfree/</span><span class=\"invisible\">2026/dec/09/homes-wildlife-datacentres-planning-laws</span></a></p><p>George Monbiot: The UK made changes in the planning approval system, and proposes more, supposedly to unblock house construction. But what they were really meant to unblock is construction of datacenters. Something similar happened in the US last week with the BAAJA law.</p>",
         "created_at": "2026-12-14T06:54:00.660Z",
         "edited_at": null,
@@ -36752,7 +36821,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36770,7 +36839,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Richard Luscombe",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Richard Luscombe",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "Ronnie Dean Stout, who pushed broken down vehicle over ridge in flames, sentenced under ‘three strikes’ law",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-08T14:35:01.000Z",
+          "title": "Man sentenced to more than 30 years for starting huge California wildfire",
+          "type": "link",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/us-news/2026/d</span><span class=\"invisible\">ec/08/california-man-park-fire-sentenced-arson</span></a></p><p>Was the starting of the Park fire in 2024 arson? Arson, the intentional starting of an uncontrolled fire, is a vicious crime, but the description here of what Stout did gives no indication that he intended to start one. Did he know that part of his car was on fire? If the fire was underneath the car, he may not have seen it. The article says he was drunk at the time. That is a crime, but not as</p>",
         "created_at": "2026-12-14T07:14:52.682Z",
         "edited_at": null,
@@ -36827,7 +36921,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36902,7 +36996,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -36920,7 +37014,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Robert Booth",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Robert Booth",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "Tech company wants US Congress to pass sweeping new laws by July 2027, saying ‘bold action’ needed to protect public",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-08T14:22:39.000Z",
+          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+          "type": "link",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/technology/202</span><span class=\"invisible\">6/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith</span></a></p><p>Microsoft has proposed laws to regulate development of supposed &quot;intelligence&quot;, as well as requiring users of cloudy artificial &quot;intelligence&quot; systems to identify themselves. Some kind of regulation of what can be developed might be necessary, but I am concerned that the effect will be to limit the actual operation of powerful machine learning systems to companies, prohibiting free ones</p>",
         "created_at": "2026-12-14T07:42:36.832Z",
         "edited_at": null,
@@ -36977,7 +37096,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37052,7 +37171,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37070,7 +37189,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Niha Masih",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Niha Masih",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-08T07:30:53.000Z",
+          "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+          "type": "link",
+          "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
+          "width": 0
+        },
         "content": "<p><a href=\"https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/world/2026/dec</span><span class=\"invisible\">/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes</span></a></p><p>India&#39;s Hindu-nationalist government is planning a massive gerrymander to weaken the influence of Muslim voters.</p>",
         "created_at": "2026-12-14T08:00:47.010Z",
         "edited_at": null,
@@ -37127,7 +37271,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37145,7 +37289,26 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "",
+          "author_url": "",
+          "authors": [],
+          "blurhash": null,
+          "description": "",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": null,
+          "provider_name": "",
+          "provider_url": "",
+          "published_at": null,
+          "title": "CAPTCHA check",
+          "type": "link",
+          "url": "https://actionnetwork.org/letters/keep-voughts-deputy-out-of-the-goa?nowrapper=true",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://actionnetwork.org/letters/keep-voughts-deputy-out-of-the-goa?nowrapper=true\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">actionnetwork.org/letters/keep</span><span class=\"invisible\">-voughts-deputy-out-of-the-goa?nowrapper=true</span></a><br /><a href=\"https://stallman.org/actionnetwork-letter-instructions.html\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/actionnetwork-let</span><span class=\"invisible\">ter-instructions.html</span></a></p><p>US citizens: call on your senators to reject Eric Ueland as head of the Government Accountability Office. His recent activity has included defiance of the GAO and attempts to corrupt it. See the instructions for how to sign this letter campaign without running any nonfree JavaScript code--not trivial, but not hard. US citizens: Join with this</p>",
         "created_at": "2026-12-14T12:39:48.707Z",
         "edited_at": null,
@@ -37202,7 +37365,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37277,7 +37440,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37295,7 +37458,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Patrick Greenfield",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Patrick Greenfield",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-09T06:00:05.000Z",
+          "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+          "type": "link",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+          "width": 0
+        },
         "content": "<p><a href=\"https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/uk-news/2026/d</span><span class=\"invisible\">ec/09/analysis-questions-local-benefits-datacentre-investment-scotland</span></a></p><p>&quot;Investment&quot; in data centers in the UK projected to create one full-time job per 13 million pounds invested. This is a lousy way to create jobs. The people who argue based on employment for approving data centers must be motivated by some other goal -- like big profits for the owners.</p>",
         "created_at": "2026-12-15T00:11:36.664Z",
         "edited_at": null,
@@ -37352,7 +37540,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37370,7 +37558,26 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "",
+          "author_url": "",
+          "authors": [],
+          "blurhash": null,
+          "description": "",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": null,
+          "provider_name": "",
+          "provider_url": "",
+          "published_at": null,
+          "title": "Glossary",
+          "type": "link",
+          "url": "https://stallman.org/glossary.html#corrupter",
+          "width": 0
+        },
         "content": "<p><a href=\"https://stallman.org/glossary.html#corrupter\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/glossary.html#cor</span><span class=\"invisible\">rupter</span></a><br /><a href=\"https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/us-news/2026/d</span><span class=\"invisible\">ec/10/trump-fbi-honorary-special-agent</span></a></p><p>*FBI names [the corrupter] an ‘honorary special agent’ despite his 34 felony convictions.* Mandatory adulation of the Great Leader is part of the usual trappings of a fascist regime.</p>",
         "created_at": "2026-12-15T00:31:26.063Z",
         "edited_at": null,
@@ -37427,7 +37634,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37445,7 +37652,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Fiona Harvey",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Fiona Harvey",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "In this week’s newsletter: The US, Russia and Saudi Arabia have been accused of weaponising science and holding hostage the progress in key climate conversations.",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-11T07:00:50.000Z",
+          "title": "Why more failed talks leave a sinking feeling about the state of our seas",
+          "type": "link",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas",
+          "width": 0
+        },
         "content": "<p><a href=\"https://www.theguardian.com/environment/2026/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/environment/20</span><span class=\"invisible\">26/dec/10/why-more-failed-talks-leave-a-sinking-feeling-about-the-state-of-our-seas</span></a></p><p>Governments subservient to fossil fuel companies sank the negotiations working on an agreement on making shipping more fuel-efficient.</p>",
         "created_at": "2026-12-15T00:51:13.226Z",
         "edited_at": null,
@@ -37502,7 +37734,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37525,7 +37757,7 @@
         "created_at": "2026-12-15T01:14:24.731Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 5,
+        "favourites_count": 6,
         "id": "117787673541473976",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -37577,7 +37809,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37595,7 +37827,32 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "Nicola Davis",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Nicola Davis",
+              "url": ""
+            }
+          ],
+          "blurhash": null,
+          "description": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": "en",
+          "provider_name": "The Guardian",
+          "provider_url": "",
+          "published_at": "2026-12-10T19:24:11.000Z",
+          "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+          "type": "link",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+          "width": 0
+        },
         "content": "<p><a href=\"https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">theguardian.com/environment/20</span><span class=\"invisible\">26/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed</span></a></p><p>An article presumes that there is something &quot;less responsible&quot; about sharing a bed with another person, whether at a music festival or otherwise. That hints at a prudish prejudice against people who have sex. That the application of the prejudice is based on factual suppositions that are often false makes it even nastier. Please don&#39;t ever make this mistake.</p>",
         "created_at": "2026-12-15T01:41:51.599Z",
         "edited_at": null,
@@ -37652,7 +37909,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37670,7 +37927,26 @@
           "url": "https://mastodon.xyz/@rms",
           "username": "rms"
         },
-        "card": null,
+        "card": {
+          "author_name": "",
+          "author_url": "",
+          "authors": [],
+          "blurhash": null,
+          "description": "",
+          "embed_url": "",
+          "height": 0,
+          "html": "",
+          "image": null,
+          "image_description": "",
+          "language": null,
+          "provider_name": "",
+          "provider_url": "",
+          "published_at": null,
+          "title": "CAPTCHA check",
+          "type": "link",
+          "url": "https://actionnetwork.org/letters/investigate-ice-prisons-and-hold-companies-accountable-for-widespread-abuse?nowrapper=true",
+          "width": 0
+        },
         "content": "<p>[1/2] <a href=\"https://actionnetwork.org/letters/investigate-ice-prisons-and-hold-companies-accountable-for-widespread-abuse?nowrapper=true\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">actionnetwork.org/letters/inve</span><span class=\"invisible\">stigate-ice-prisons-and-hold-companies-accountable-for-widespread-abuse?nowrapper=true</span></a><br /><a href=\"https://stallman.org/actionnetwork-letter-instructions.html\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">stallman.org/actionnetwork-let</span><span class=\"invisible\">ter-instructions.html</span></a></p><p>US citizens: call on your congresscritter and senators to investigate privatized ICE prisons and hold prison companies accountable for widespread abuse. In my letter, I called for legally prohibiting privatized prisons, with this text: I urge you to push for a law to prohibit all use of privatized</p>",
         "created_at": "2026-12-15T01:58:02.151Z",
         "edited_at": null,
@@ -37693,7 +37969,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 3,
+        "reblogs_count": 4,
         "replies_count": 1,
         "sensitive": false,
         "spoiler_text": "",
@@ -37727,7 +38003,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
@@ -37768,8 +38044,8 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 1,
-        "replies_count": 0,
+        "reblogs_count": 2,
+        "replies_count": 1,
         "sensitive": false,
         "spoiler_text": "",
         "tags": [],
@@ -37802,7 +38078,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 8318,
+          "followers_count": 8322,
           "following_count": 0,
           "group": false,
           "header": "https://6-28.mastodon.xyz/accounts/headers/110/426/658/158/664/185/original/8d7c7a460c317a76.png",
