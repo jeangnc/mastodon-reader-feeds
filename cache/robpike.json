@@ -2415,11 +2415,11 @@
                   }
                 },
                 "preview_remote_url": null,
-                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/small/6b2f89ad061a942a.jpg",
+                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/small/cf7b711c8b2818a1.jpg",
                 "remote_url": "https://files.mastodon.social/media_attachments/files/117/617/677/747/936/478/original/6a440aff6518a373.jpg",
                 "text_url": null,
                 "type": "image",
-                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/original/6b2f89ad061a942a.jpg"
+                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/617/678/520/175/254/original/cf7b711c8b2818a1.jpg"
               }
             ],
             "mentions": [],
@@ -2628,11 +2628,11 @@
                   }
                 },
                 "preview_remote_url": null,
-                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/small/748ab884e4d12eb5.png",
+                "preview_url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/small/2c5bca0967f07b68.png",
                 "remote_url": "https://media.infosec.exchange/infosec.exchange/media_attachments/files/117/667/716/999/660/527/original/8501486262c675ce.png",
                 "text_url": null,
                 "type": "image",
-                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/original/748ab884e4d12eb5.png"
+                "url": "https://m.f-h.co/cosocial-ca/cache/media_attachments/files/117/667/717/196/174/063/original/2c5bca0967f07b68.png"
               }
             ],
             "mentions": [],
@@ -3012,7 +3012,7 @@
         },
         "quotes_count": 4,
         "reblog": null,
-        "reblogs_count": 177,
+        "reblogs_count": 174,
         "replies_count": 12,
         "sensitive": false,
         "spoiler_text": "",
@@ -3110,7 +3110,7 @@
         "created_at": "2026-12-14T01:54:21.080Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 36,
+        "favourites_count": 37,
         "id": "117782168277902764",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -3207,7 +3207,7 @@
         "created_at": "2026-12-14T07:29:20.544Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 106,
+        "favourites_count": 118,
         "id": "117783485516427538",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -3225,8 +3225,8 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 33,
-        "replies_count": 26,
+        "reblogs_count": 38,
+        "replies_count": 30,
         "sensitive": false,
         "spoiler_text": "",
         "tagged_collections": [],
