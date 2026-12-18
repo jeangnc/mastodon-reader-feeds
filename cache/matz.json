@@ -4,7 +4,7 @@
     "name": "Yukihiro Matz Matsumoto",
     "user": "matz"
   },
-  "last_success": "2026-12-17",
+  "last_success": "2026-12-18",
   "posts": {
     "ruby.social/114164240722970098": {
       "host": "ruby.social",
@@ -1126,21 +1126,21 @@
           "author_name": "",
           "author_url": "",
           "authors": [],
-          "blurhash": "UoTRZxo}hKninOfkf+f6hee.dqg3pce.enfk",
-          "description": "Hire us to upgrade your Rails application: We wrote The Complete Guide to Upgrade Rails. Outsource upgrading Rails. Let us help with Ruby and Rails maintenance!",
+          "blurhash": "UHRVthIB$*xa%3VsxuW;_3%MIoj[~qofM{t7",
+          "description": "Stuck on legacy Rails? We upgrade your Ruby on Rails application without interrupting product development. 100+ apps upgraded since 2012. Wrote the book on it.",
           "embed_url": "",
-          "height": 352,
+          "height": 348,
           "html": "",
-          "image": null,
-          "image_description": "",
+          "image": "https://cdn.masto.host/rubysocial/cache/preview_cards/images/002/168/807/original/dab396caeede7dfb.png",
+          "image_description": "Rails Upgrade Service",
           "language": "en",
-          "provider_name": "",
+          "provider_name": "FastRuby.io",
           "provider_url": "",
           "published_at": null,
           "title": "Rails Upgrade Service",
           "type": "link",
           "url": "https://www.fastruby.io/?utm_source=matz&utm_medium=paidplacement&utm_campaign=matz-post-december-2025&utm_term=upgrade-services&utm_content=upgrade#contactus",
-          "width": 352
+          "width": 662
         },
         "content": "<p>Are you Ready for Ruby 4.0?</p><p>The <a href=\"https://ruby.social/tags/FastRuby\" class=\"mention hashtag\" rel=\"tag\">#<span>FastRuby</span></a> team can help 👉 <a href=\"https://www.fastruby.io/?utm_source=matz&amp;utm_medium=paidplacement&amp;utm_campaign=matz-post-december-2025&amp;utm_term=upgrade-services&amp;utm_content=upgrade#contactus\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">fastruby.io/?utm_source=matz&amp;u</span><span class=\"invisible\">tm_medium=paidplacement&amp;utm_campaign=matz-post-december-2025&amp;utm_term=upgrade-services&amp;utm_content=upgrade#contactus</span></a> <br />[from my GitHub Sponsor]</p>",
         "created_at": "2025-12-26T09:20:18.408Z",
