@@ -4,7 +4,7 @@
     "name": "daniel:// stenberg://",
     "user": "bagder"
   },
-  "last_success": "2026-12-27",
+  "last_success": "2026-12-28",
   "posts": {
     "mastodon.social/117551753117506903": {
       "host": "mastodon.social",
@@ -30183,7 +30183,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30200,7 +30200,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30310,7 +30310,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30327,7 +30327,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30341,7 +30341,7 @@
         "created_at": "2026-12-24T11:31:46.974Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 170,
+        "favourites_count": 171,
         "id": "117841061934630216",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -30407,7 +30407,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30424,7 +30424,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30534,7 +30534,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30551,7 +30551,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30661,7 +30661,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30678,7 +30678,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30783,7 +30783,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30800,7 +30800,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -30814,7 +30814,7 @@
         "created_at": "2026-12-25T10:47:18.076Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 353,
+        "favourites_count": 357,
         "id": "117846549336665233",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -30862,7 +30862,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 109,
+        "reblogs_count": 110,
         "replies_count": 4,
         "sensitive": false,
         "spoiler_text": "",
@@ -30915,7 +30915,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -30932,7 +30932,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31043,7 +31043,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31060,7 +31060,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31166,7 +31166,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31183,7 +31183,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31268,7 +31268,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31285,7 +31285,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31384,7 +31384,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31401,7 +31401,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31511,7 +31511,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31528,7 +31528,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31561,7 +31561,7 @@
         "created_at": "2026-12-26T23:24:30.759Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 94,
+        "favourites_count": 95,
         "id": "117855189123423734",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -31579,7 +31579,7 @@
         },
         "quotes_count": 1,
         "reblog": null,
-        "reblogs_count": 25,
+        "reblogs_count": 26,
         "replies_count": 2,
         "sensitive": false,
         "spoiler_text": "",
@@ -31627,7 +31627,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31644,7 +31644,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31683,7 +31683,7 @@
         "created_at": "2026-12-27T21:05:37.558Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 1,
+        "favourites_count": 6,
         "id": "117860305309457155",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -31754,7 +31754,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57324,
+          "followers_count": 57327,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -31771,7 +31771,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13776,
+          "statuses_count": 13784,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -31810,8 +31810,135 @@
         "created_at": "2026-12-27T21:07:34.433Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 0,
+        "favourites_count": 6,
         "id": "117860312964397473",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 0,
+        "replies_count": 1,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [
+          {
+            "name": "curl",
+            "url": "https://mastodon.social/tags/curl"
+          }
+        ],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860312964397473",
+        "url": "https://mastodon.social/@bagder/117860312964397473",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860325237374045": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": {
+          "author_name": "Lebyy",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "Lebyy",
+              "url": ""
+            }
+          ],
+          "blurhash": "USRfkCNFog%M-;tQWBt7ofxuWAM{~qj]WBRj",
+          "description": "Fixes #24704.\nhttp_range() builds data->state.rangeline for the generated Range: header, but when a custom Range header is present it skips both the free and the rebuild. curl_easy_reset() does ...",
+          "embed_url": "",
+          "height": 339,
+          "html": "",
+          "image": "https://files.mastodon.social/cache/preview_cards/images/220/203/605/original/cf8243e51af7f188.png",
+          "image_description": "Fixes #24704.\nhttp_range() builds data-&gt;state.rangeline for the generated Range: header, but when a custom Range header is present it skips both the free and the rebuild. curl_easy_reset() does ...",
+          "language": "en",
+          "provider_name": "GitHub",
+          "provider_url": "",
+          "published_at": null,
+          "title": "http: drop a stale Range line on a reused handle by Lebyy · Pull Request #24706 · curl/curl",
+          "type": "link",
+          "url": "https://github.com/curl/curl/issues/24706",
+          "width": 678
+        },
+        "content": "<p>Welcome Lebyy as <a href=\"https://mastodon.social/tags/curl\" class=\"mention hashtag\" rel=\"tag\">#<span>curl</span></a> commit author 1651: <a href=\"https://github.com/curl/curl/issues/24706\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">github.com/curl/curl/issues/24</span><span class=\"invisible\">706</span></a></p>",
+        "created_at": "2026-12-27T21:10:41.634Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 5,
+        "id": "117860325237374045",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
         "language": "en",
@@ -31839,13 +31966,598 @@
             "url": "https://mastodon.social/tags/curl"
           }
         ],
-        "uri": "https://mastodon.social/users/bagder/statuses/117860312964397473",
-        "url": "https://mastodon.social/@bagder/117860312964397473",
+        "uri": "https://mastodon.social/users/bagder/statuses/117860325237374045",
+        "url": "https://mastodon.social/@bagder/117860325237374045",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860380052503525": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": null,
+        "content": "<p>our wave of high volume vulnerability reports for <a href=\"https://mastodon.social/tags/curl\" class=\"mention hashtag\" rel=\"tag\">#<span>curl</span></a> is gradually transitioning into a high volume pull request avalanche... Good stuff, but hard work to deal with!</p>",
+        "created_at": "2026-12-27T21:24:38.053Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 30,
+        "id": "117860380052503525",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 3,
+        "replies_count": 1,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [
+          {
+            "name": "curl",
+            "url": "https://mastodon.social/tags/curl"
+          }
+        ],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860380052503525",
+        "url": "https://mastodon.social/@bagder/117860380052503525",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860515987222489": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": {
+          "author_name": "KetanKeshava",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "KetanKeshava",
+              "url": ""
+            }
+          ],
+          "blurhash": "USRMe;Rjxa%M-;xuWAt7t7xtM{Rj~qf6ayRj",
+          "description": "If a transfer is skipped because the --etag-save file can't be created, curl moves on to the options after --next but keeps the old URL position. The next request then goes to the previous URL,...",
+          "embed_url": "",
+          "height": 339,
+          "html": "",
+          "image": "https://files.mastodon.social/cache/preview_cards/images/220/206/528/original/208c9dae017963dc.png",
+          "image_description": "If a transfer is skipped because the --etag-save file can&#39;t be created, curl moves on to the options after --next but keeps the old URL position. The next request then goes to the previous URL,...",
+          "language": "en",
+          "provider_name": "GitHub",
+          "provider_url": "",
+          "published_at": null,
+          "title": "tool_operate: reset the URL state when moving to the next config by KetanKeshava · Pull Request #24697 · curl/curl",
+          "type": "link",
+          "url": "https://github.com/curl/curl/issues/24697",
+          "width": 678
+        },
+        "content": "<p>Welcome Ketan Keshav as <a href=\"https://mastodon.social/tags/curl\" class=\"mention hashtag\" rel=\"tag\">#<span>curl</span></a> commit author 1652: <a href=\"https://github.com/curl/curl/issues/24697\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">github.com/curl/curl/issues/24</span><span class=\"invisible\">697</span></a></p>",
+        "created_at": "2026-12-27T21:59:12.246Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 7,
+        "id": "117860515987222489",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 0,
+        "replies_count": 0,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [
+          {
+            "name": "curl",
+            "url": "https://mastodon.social/tags/curl"
+          }
+        ],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860515987222489",
+        "url": "https://mastodon.social/@bagder/117860515987222489",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860676238018229": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": null,
+        "content": "<p>18.7 days since the <a href=\"https://mastodon.social/tags/curl\" class=\"mention hashtag\" rel=\"tag\">#<span>curl</span></a> release and we have 196 bugfixes logged written by 57 authors. Six confirmed vulnerabilities.</p>",
+        "created_at": "2026-12-27T22:39:57.479Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 10,
+        "id": "117860676238018229",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 2,
+        "replies_count": 0,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [
+          {
+            "name": "curl",
+            "url": "https://mastodon.social/tags/curl"
+          }
+        ],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860676238018229",
+        "url": "https://mastodon.social/@bagder/117860676238018229",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860787451138756": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": {
+          "author_name": "BladeForrm",
+          "author_url": "",
+          "authors": [
+            {
+              "account": null,
+              "name": "BladeForrm",
+              "url": ""
+            }
+          ],
+          "blurhash": "USRfkBMy%Mx[-;ogkBofxuxuM{Rj~qoyRQax",
+          "description": "Curl_auth_decode_spnego_message() enforces a policy to exclude NTLM from SPNEGO negotiation (matching SSPI \"!ntlm\"), but several error paths fail open:\n\nErrors from Curl_gss_indicate_mech...",
+          "embed_url": "",
+          "height": 339,
+          "html": "",
+          "image": "https://files.mastodon.social/cache/preview_cards/images/220/210/717/original/6681606e1eb52f84.png",
+          "image_description": "Curl_auth_decode_spnego_message() enforces a policy to exclude NTLM from SPNEGO negotiation (matching SSPI &quot;!ntlm&quot;), but several error paths fail open:\n\nErrors from Curl_gss_indicate_mech...",
+          "language": "en",
+          "provider_name": "GitHub",
+          "provider_url": "",
+          "published_at": null,
+          "title": "spnego_gssapi: fail closed when NTLM restriction or inquiry fails by BladeForrm · Pull Request #24648 · curl/curl",
+          "type": "link",
+          "url": "https://github.com/curl/curl/issues/24648",
+          "width": 678
+        },
+        "content": "<p>Welcome sharp as <a href=\"https://mastodon.social/tags/curl\" class=\"mention hashtag\" rel=\"tag\">#<span>curl</span></a> commit author 1653: <a href=\"https://github.com/curl/curl/issues/24648\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">github.com/curl/curl/issues/24</span><span class=\"invisible\">648</span></a></p>",
+        "created_at": "2026-12-27T23:08:14.475Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 5,
+        "id": "117860787451138756",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 0,
+        "replies_count": 0,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [
+          {
+            "name": "curl",
+            "url": "https://mastodon.social/tags/curl"
+          }
+        ],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860787451138756",
+        "url": "https://mastodon.social/@bagder/117860787451138756",
+        "visibility": "public"
+      }
+    },
+    "mastodon.social/117860800574650111": {
+      "host": "mastodon.social",
+      "status": {
+        "account": {
+          "acct": "bagder",
+          "avatar": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "avatar_description": "",
+          "avatar_static": "https://files.mastodon.social/accounts/avatars/000/039/207/original/972a88b4292b90af.jpg",
+          "bot": false,
+          "created_at": "2017-04-03T00:00:00.000Z",
+          "discoverable": true,
+          "display_name": "daniel:// stenberg://",
+          "emojis": [],
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "current_user": "denied",
+            "manual": []
+          },
+          "fields": [
+            {
+              "name": "website",
+              "value": "<a href=\"https://daniel.haxx.se/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2022-11-10T22:47:00.998+00:00"
+            },
+            {
+              "name": "github",
+              "value": "<a href=\"https://github.com/bagder\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/bagder</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-02-02T09:32:48.852+00:00"
+            },
+            {
+              "name": "GPG key : 27ED EAF2 2F3A BCEB 50DB 9A12 5CC9 08FD B71E 12C2",
+              "value": "<a href=\"https://daniel.haxx.se/mykey.asc\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">daniel.haxx.se/mykey.asc</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ],
+          "followers_count": 57327,
+          "following_count": 287,
+          "group": false,
+          "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "header_description": "",
+          "header_static": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
+          "hide_collections": false,
+          "id": "39207",
+          "indexable": true,
+          "last_status_at": "2026-12-27",
+          "locked": false,
+          "noindex": false,
+          "note": "<p>I write curl. I don&#39;t know anything.</p>",
+          "roles": [],
+          "show_featured": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "statuses_count": 13784,
+          "uri": "https://mastodon.social/users/bagder",
+          "url": "https://mastodon.social/@bagder",
+          "username": "bagder"
+        },
+        "application": {
+          "name": "Web",
+          "website": null
+        },
+        "card": null,
+        "content": "<p>My curl is compliant!</p>",
+        "created_at": "2026-12-27T23:11:34.709Z",
+        "edited_at": null,
+        "emojis": [],
+        "favourites_count": 85,
+        "id": "117860800574650111",
+        "in_reply_to_account_id": null,
+        "in_reply_to_id": null,
+        "language": "en",
+        "media_attachments": [
+          {
+            "blurhash": "UABfCM%M0LMd^+%2R%IoNfXTRPM{IBSgt7sn",
+            "description": "A screenshot from Verizon's 30 second TV commercial showing a poster on the wall saying \"is your curl compliant?\" (obviously not referring to the software curl, but we're ignoring that for now)",
+            "id": "117860796064178314",
+            "meta": {
+              "focus": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "original": {
+                "aspect": 1.7792022792022792,
+                "height": 702,
+                "size": "1249x702",
+                "width": 1249
+              },
+              "small": {
+                "aspect": 1.7777777777777777,
+                "height": 360,
+                "size": "640x360",
+                "width": 640
+              }
+            },
+            "preview_remote_url": null,
+            "preview_url": "https://files.mastodon.social/media_attachments/files/117/860/796/064/178/314/small/43eab06bee098415.png",
+            "remote_url": null,
+            "text_url": null,
+            "type": "image",
+            "url": "https://files.mastodon.social/media_attachments/files/117/860/796/064/178/314/original/43eab06bee098415.png"
+          }
+        ],
+        "mentions": [],
+        "poll": null,
+        "quote": null,
+        "quote_approval": {
+          "automatic": [
+            "public"
+          ],
+          "current_user": "denied",
+          "manual": []
+        },
+        "quotes_count": 0,
+        "reblog": null,
+        "reblogs_count": 39,
+        "replies_count": 3,
+        "sensitive": false,
+        "spoiler_text": "",
+        "tagged_collections": [],
+        "tags": [],
+        "uri": "https://mastodon.social/users/bagder/statuses/117860800574650111",
+        "url": "https://mastodon.social/@bagder/117860800574650111",
         "visibility": "public"
       }
     }
   },
   "sources": {
-    "bagder@mastodon.social": "117860312964397473"
+    "bagder@mastodon.social": "117860800574650111"
   }
 }
