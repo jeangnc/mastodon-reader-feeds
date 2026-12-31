@@ -4,7 +4,7 @@
     "name": "daniel:// stenberg://",
     "user": "bagder"
   },
-  "last_success": "2026-12-30",
+  "last_success": "2026-12-31",
   "posts": {
     "mastodon.social/117551753117506903": {
       "host": "mastodon.social",
@@ -33326,7 +33326,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33343,7 +33343,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -33458,7 +33458,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33475,7 +33475,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -33581,7 +33581,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33598,7 +33598,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -33708,7 +33708,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33725,7 +33725,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -33835,7 +33835,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33852,7 +33852,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -33962,7 +33962,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -33979,7 +33979,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34078,7 +34078,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34095,7 +34095,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34199,7 +34199,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34216,7 +34216,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34230,7 +34230,7 @@
         "created_at": "2026-12-29T14:48:46.675Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 159,
+        "favourites_count": 160,
         "id": "117870148103481085",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -34274,7 +34274,7 @@
                   "verified_at": null
                 }
               ],
-              "followers_count": 57404,
+              "followers_count": 57413,
               "following_count": 287,
               "group": false,
               "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34291,7 +34291,7 @@
               "show_featured": true,
               "show_media": true,
               "show_media_replies": true,
-              "statuses_count": 13833,
+              "statuses_count": 13834,
               "uri": "https://mastodon.social/users/bagder",
               "url": "https://mastodon.social/@bagder",
               "username": "bagder"
@@ -34418,7 +34418,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34435,7 +34435,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34545,7 +34545,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34562,7 +34562,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34677,7 +34677,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34694,7 +34694,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34804,7 +34804,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34821,7 +34821,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -34931,7 +34931,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -34948,7 +34948,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35063,7 +35063,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35080,7 +35080,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35094,7 +35094,7 @@
         "created_at": "2026-12-30T09:08:01.003Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 5,
+        "favourites_count": 6,
         "id": "117874470486160047",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -35165,7 +35165,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35182,7 +35182,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35196,7 +35196,7 @@
         "created_at": "2026-12-30T09:13:24.404Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 70,
+        "favourites_count": 73,
         "id": "117874491679298229",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -35244,7 +35244,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 46,
+        "reblogs_count": 48,
         "replies_count": 3,
         "sensitive": false,
         "spoiler_text": "",
@@ -35297,7 +35297,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35314,7 +35314,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35347,7 +35347,7 @@
         "created_at": "2026-12-30T09:23:04.609Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 16,
+        "favourites_count": 20,
         "id": "117874529704986880",
         "in_reply_to_account_id": "39207",
         "in_reply_to_id": "117874491679298229",
@@ -35372,7 +35372,7 @@
         },
         "quotes_count": 0,
         "reblog": null,
-        "reblogs_count": 15,
+        "reblogs_count": 16,
         "replies_count": 2,
         "sensitive": false,
         "spoiler_text": "",
@@ -35420,7 +35420,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35437,7 +35437,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35451,7 +35451,7 @@
         "created_at": "2026-12-30T10:06:44.608Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 30,
+        "favourites_count": 32,
         "id": "117874701408620953",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -35470,7 +35470,7 @@
         "quotes_count": 0,
         "reblog": null,
         "reblogs_count": 3,
-        "replies_count": 2,
+        "replies_count": 3,
         "sensitive": false,
         "spoiler_text": "",
         "tagged_collections": [],
@@ -35517,7 +35517,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35534,7 +35534,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35567,7 +35567,7 @@
         "created_at": "2026-12-30T13:50:28.033Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 27,
+        "favourites_count": 33,
         "id": "117875581126635578",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
@@ -35583,9 +35583,9 @@
           "current_user": "denied",
           "manual": []
         },
-        "quotes_count": 1,
+        "quotes_count": 2,
         "reblog": null,
-        "reblogs_count": 12,
+        "reblogs_count": 13,
         "replies_count": 4,
         "sensitive": false,
         "spoiler_text": "",
@@ -35633,7 +35633,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35650,7 +35650,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35760,7 +35760,7 @@
               "verified_at": null
             }
           ],
-          "followers_count": 57404,
+          "followers_count": 57413,
           "following_count": 287,
           "group": false,
           "header": "https://files.mastodon.social/accounts/headers/000/039/207/original/14b6fb808cf09ba2.jpg",
@@ -35777,7 +35777,7 @@
           "show_featured": true,
           "show_media": true,
           "show_media_replies": true,
-          "statuses_count": 13833,
+          "statuses_count": 13834,
           "uri": "https://mastodon.social/users/bagder",
           "url": "https://mastodon.social/@bagder",
           "username": "bagder"
@@ -35791,7 +35791,7 @@
         "created_at": "2026-12-30T16:36:43.574Z",
         "edited_at": null,
         "emojis": [],
-        "favourites_count": 10,
+        "favourites_count": 17,
         "id": "117876234882686558",
         "in_reply_to_account_id": null,
         "in_reply_to_id": null,
