@@ -4,12 +4,12 @@
     "bagder": {
       "last_success": "2027-01-01",
       "ok": true,
-      "posts": 307
+      "posts": 308
     },
     "dhh": {
-      "error": "HTTP Error 503: Service Unavailable",
       "last_success": "2027-01-01",
-      "ok": false
+      "ok": true,
+      "posts": 0
     },
     "matz": {
       "last_success": "2027-01-01",
