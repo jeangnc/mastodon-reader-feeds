@@ -7,9 +7,9 @@
       "posts": 307
     },
     "dhh": {
+      "error": "HTTP Error 503: Service Unavailable",
       "last_success": "2027-01-01",
-      "ok": true,
-      "posts": 0
+      "ok": false
     },
     "matz": {
       "last_success": "2027-01-01",
